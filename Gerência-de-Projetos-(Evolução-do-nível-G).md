@@ -19,10 +19,9 @@ Resultados Esperados da Gerência de Projetos:
 **GPR8.** As tarefas, os recursos e o ambiente de trabalho necessários para executar o projeto são planejados; 
 
 **GPR9.** Os dados relevantes do projeto são identificados e planejados quanto à forma de coleta, armazenamento e distribuição. Um mecanismo é estabelecido para acessá-los, incluindo, se pertinente, questões de privacidade e segurança;
-* Os dados referentes ao projeto são todos armazenados Github e Google Drive:<br>Github (https://github.com/MatheusRBarbosa/meu-pedido)<br>Google Drive (https://drive.google.com/drive/folders/1yJ4gWjmzyGMtU5vDfJqpAzYNkt0vSrBP?usp=sharing)
+* Os dados referentes ao projeto são todos armazenados no Github e Google Drive:<br>Github (https://github.com/MatheusRBarbosa/meu-pedido)<br>Google Drive (https://drive.google.com/drive/folders/1yJ4gWjmzyGMtU5vDfJqpAzYNkt0vSrBP?usp=sharing)
 
 **GPR10.** (Até o nível F). Planos para a execução do projeto são estabelecidos e reunidos no Plano do Projeto;
-
 
 **GPR11.** A viabilidade de atingir as metas do projeto, considerando as restrições e os recursos disponíveis, é avaliada. Se necessário, ajustes são realizados;
 
