@@ -1,1 +1,20 @@
-Welcome to the meu-pedido wiki!
+"O propósito do processo Gerência de Requisitos é gerenciar os requisitos dos produtos e componentes do produto do projeto e identificar inconsistências entre os requisitos, os planos do projeto e os produtos de trabalho do projeto".
+
+Resultados Esperados da Gerência de Requisitos:
+
+**GRE 1.** O entendimento dos requisitos é obtido junto aos fornecedores de requisitos;
+* Estudo dos requisitos é obtido feito pelo grupo através de reuniões tanto presenciais no campus Ifes Serra quanto a distância através das ferramentas Google drive e Github.
+
+
+**GRE 2.** Os requisitos são avaliados com base em critérios objetivos e um comprometimento da equipe técnica com estes requisitos é obtido;
+* Os requisitos são classificados de acordo com suas prioridades, variando entre baixa, média e alta.
+![](https://github.com/MatheusRBarbosa/meu-pedido/blob/master/Diagramas/requisitos.PNG)
+**GRE 3.** A rastreabilidade bidirecional entre os requisitos e os produtos de trabalho é estabelecida e mantida;
+*A rastreabilidade horizontal é demonstrada nos requisitos funcionais abaixo, demonstrando a dependência entre eles.
+ 
+
+**GRE 4.** Revisões em planos e produtos de trabalho do projeto são realizadas visando identificar e corrigir inconsistências em relação aos requisitos;
+*
+
+**GRE 5.** Mudanças nos requisitos são gerenciadas ao longo do projeto.
+
