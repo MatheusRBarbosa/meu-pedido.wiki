@@ -8,6 +8,7 @@ Resultados Esperados da Gerência de Requisitos:
 
 **GRE 2.** Os requisitos são avaliados com base em critérios objetivos e um comprometimento da equipe técnica com estes requisitos é obtido;
 * Os requisitos são classificados de acordo com suas prioridades, variando entre baixa, média e alta.
+
 ![](https://github.com/MatheusRBarbosa/meu-pedido/blob/master/Diagramas/requisitos.PNG)
 **GRE 3.** A rastreabilidade bidirecional entre os requisitos e os produtos de trabalho é estabelecida e mantida;
 *A rastreabilidade horizontal é demonstrada nos requisitos funcionais abaixo, demonstrando a dependência entre eles.
