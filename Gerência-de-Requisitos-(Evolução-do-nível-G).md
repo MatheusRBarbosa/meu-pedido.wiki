@@ -12,7 +12,7 @@ Resultados Esperados da Gerência de Requisitos:
 **GRE 3.** A rastreabilidade bidirecional entre os requisitos e os produtos de trabalho é estabelecida e mantida;
 *A rastreabilidade horizontal é demonstrada nos requisitos funcionais abaixo, aonde é observada a dependência entre eles.
  
-      ![](https://github.com/MatheusRBarbosa/meu-pedido/blob/master/Diagramas/requisitos.PNG)
+![](https://github.com/MatheusRBarbosa/meu-pedido/blob/master/Diagramas/requisitos.PNG)
 
 **GRE 4.** Revisões em planos e produtos de trabalho do projeto são realizadas visando identificar e corrigir inconsistências em relação aos requisitos;
 *
