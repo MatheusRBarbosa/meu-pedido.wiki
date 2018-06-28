@@ -10,7 +10,7 @@ Resultados Esperados da Gerência de Requisitos:
 * Os requisitos são classificados de acordo com suas prioridades, variando entre baixa, média e alta.
 
 **GRE 3.** A rastreabilidade bidirecional entre os requisitos e os produtos de trabalho é estabelecida e mantida;
-*A rastreabilidade horizontal é demonstrada nos requisitos funcionais abaixo, aonde é observada a dependência entre eles.
+A rastreabilidade horizontal é demonstrada nos requisitos funcionais abaixo, aonde é observada a dependência entre eles.
  
 ![](https://github.com/MatheusRBarbosa/meu-pedido/blob/master/Diagramas/requisitos.PNG)
 
