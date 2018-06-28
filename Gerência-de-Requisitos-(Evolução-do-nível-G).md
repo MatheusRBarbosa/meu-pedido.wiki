@@ -14,6 +14,8 @@ Resultados Esperados da Gerência de Requisitos:
  
 ![](https://github.com/MatheusRBarbosa/meu-pedido/blob/master/Diagramas/requisitos.PNG)
 
+* A rastreabilidade vertical é demonstrada através da dependência entre os requisitos, diagrama de caso de uso e de classe  
+
 **GRE 4.** Revisões em planos e produtos de trabalho do projeto são realizadas visando identificar e corrigir inconsistências em relação aos requisitos;
 *
 
