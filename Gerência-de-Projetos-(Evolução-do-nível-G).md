@@ -33,6 +33,7 @@ um tela para realizar controle dos produtos, como edição de quantidade e preç
 * Todo o documento é feito seguindo o template pré-estabelecido no Google Drive.
 
 **GPR11.** A viabilidade de atingir as metas do projeto, considerando as restrições e os recursos disponíveis, é avaliada. Se necessário, ajustes são realizados;
+* A viabilidade de atingir as metas são realizadas a cada duas semanas juntamente com a revisão de requisitos.
 
 **GPR12.** O plano do projeto é revisado com todos os interessados e o compromisso com ele é obtido 
 
