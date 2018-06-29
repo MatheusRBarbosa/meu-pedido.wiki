@@ -40,9 +40,10 @@ um tela para realizar controle dos produtos, como edição de quantidade e preç
 * **GPR10 e GPR13:** Todo o documento é feito seguindo o template pré-estabelecido no Google Drive.
 
 **GPR14.** O envolvimento das partes interessadas no projeto é gerenciado;
-* Através das ferramentas (Github e Google Drive) utilizadas no desenvolvimento do trabalho é possível ter o controle de quem está realizando alterações, possibilitando o gerenciamento
+* Através das ferramentas (Github e Google Drive) utilizadas no desenvolvimento do trabalho é possível ter o controle de quem está realizando alterações, possibilitando o gerenciamento.
 
 **GPR15.** Revisões são realizadas em marcos do projeto e conforme estabelecido no planejamento;
+* No início das novas etapas do projeto verifica-se há condições para que seja iniciada e no final se todos os critérios foram devidamente cumpridos.
 
 **GPR16.** Registros de problemas identificados e o resultado da análise de questões pertinentes, incluindo dependências críticas, são estabelecido no planejamento;
 
