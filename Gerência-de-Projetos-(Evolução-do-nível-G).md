@@ -46,5 +46,7 @@ um tela para realizar controle dos produtos, como edição de quantidade e preç
 * No início das novas etapas do projeto verifica-se há condições para que seja iniciada e no final se todos os critérios foram devidamente cumpridos.
 
 **GPR16.** Registros de problemas identificados e o resultado da análise de questões pertinentes, incluindo dependências críticas, são estabelecido no planejamento;
+* Problemas identificados são registrados em forma de comentário no Google Drive. 
+![](https://github.com/MatheusRBarbosa/meu-pedido/blob/master/Diagramas/comentarioDrive.PNG)
 
 **GPR17.** Ações para corrigir desvios em relação ao planejamento e para prevenir a repetição dos problemas identificados são estabelecidas, implementadas e acompanhadas até a sua conclusão;
