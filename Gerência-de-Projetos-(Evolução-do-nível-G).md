@@ -50,3 +50,4 @@ um tela para realizar controle dos produtos, como edição de quantidade e preç
 ![](https://github.com/MatheusRBarbosa/meu-pedido/blob/master/Diagramas/comentarioDrive.PNG)
 
 **GPR17.** Ações para corrigir desvios em relação ao planejamento e para prevenir a repetição dos problemas identificados são estabelecidas, implementadas e acompanhadas até a sua conclusão;
+* Comentários fixados são utilizados como lembrete para um problema não voltar a ocorrer
