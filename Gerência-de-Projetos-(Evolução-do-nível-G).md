@@ -35,7 +35,7 @@ um tela para realizar controle dos produtos, como edição de quantidade e preç
 **GPR11.** A viabilidade de atingir as metas do projeto, considerando as restrições e os recursos disponíveis, é avaliada. Se necessário, ajustes são realizados;
 
 **GPR12.** O plano do projeto é revisado com todos os interessados e o compromisso com ele é obtido 
-* **GPR11 e GPR12:** A viabilidade de atingir as metas são realizadas a cada duas semanas juntamente com toda a equipe juntamente com a revisão de requisitos.
+* **GPR11 e GPR12:** A viabilidade de atingir as metas são realizadas a cada duas semanas juntamente com toda a equipe ao mesmo tempo em que é feita a revisão de requisitos.
 
 **GPR13.** (Até o nível F). O progresso do projeto é monitorado com relação ao estabelecido no Plano do Projeto e os resultados são documentos;
 
