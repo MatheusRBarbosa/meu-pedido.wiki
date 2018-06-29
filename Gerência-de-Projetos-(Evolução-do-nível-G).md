@@ -40,6 +40,7 @@ um tela para realizar controle dos produtos, como edição de quantidade e preç
 **GPR13.** (Até o nível F). O progresso do projeto é monitorado com relação ao estabelecido no Plano do Projeto e os resultados são documentos;
 
 **GPR14.** O envolvimento das partes interessadas no projeto é gerenciado;
+* Através das ferramentas (Github e Google Drive) utilizadas no desenvolvimento do trabalho é possível ter o controle de quem está realizando alterações, possibilitando o gerenciamento
 
 **GPR15.** Revisões são realizadas em marcos do projeto e conforme estabelecido no planejamento;
 
