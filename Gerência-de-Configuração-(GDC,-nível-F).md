@@ -21,3 +21,4 @@ configuração e baselines são controlados
 assegurar que as baselines e os itens de configuração estejam íntegros,
 completos e consistentes
 
+O sistema utilizado para gerenciar o controle de modificações e armazenamentos é o Github
