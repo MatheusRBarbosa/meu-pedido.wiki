@@ -20,3 +20,4 @@ configuração e baselines são controlados
 **GCO7** - Auditorias de configuração são realizadas objetivamente para
 assegurar que as baselines e os itens de configuração estejam íntegros,
 completos e consistentes
+
