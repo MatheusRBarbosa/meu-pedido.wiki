@@ -22,7 +22,7 @@ um tela para realizar controle dos produtos, como edição de quantidade e preç
 **GPR7.** Os recursos humanos para o projeto são planejados considerando o perfil e conhecimento necessários para executá-lo; 
 
 **GPR8.** As tarefas, os recursos e o ambiente de trabalho necessários para executar o projeto são planejados; 
-* O GPR2 ao GPR8 é demonstrado na imagem abaixo:
+* Do GPR2 ao GPR8 é demonstrado na imagem abaixo:
 
 ![](https://github.com/MatheusRBarbosa/meu-pedido/blob/master/Diagramas/gest%C3%A3o%20de%20projeto.PNG)
 
