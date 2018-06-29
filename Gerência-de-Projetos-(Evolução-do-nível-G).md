@@ -30,6 +30,7 @@ um tela para realizar controle dos produtos, como edição de quantidade e preç
 * Os dados referentes ao projeto são todos armazenados no Github e Google Drive:<br>**Github** (https://github.com/MatheusRBarbosa/meu-pedido)<br>**Google Drive** (https://drive.google.com/drive/folders/1yJ4gWjmzyGMtU5vDfJqpAzYNkt0vSrBP?usp=sharing)
 
 **GPR10.** (Até o nível F). Planos para a execução do projeto são estabelecidos e reunidos no Plano do Projeto;
+* Todo o documento é feito seguindo o template pré-estabelecido no Google Drive.
 
 **GPR11.** A viabilidade de atingir as metas do projeto, considerando as restrições e os recursos disponíveis, é avaliada. Se necessário, ajustes são realizados;
 
