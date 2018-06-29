@@ -23,6 +23,8 @@ um tela para realizar controle dos produtos, como edição de quantidade e preç
 
 **GPR8.** As tarefas, os recursos e o ambiente de trabalho necessários para executar o projeto são planejados; 
 
+![](https://github.com/MatheusRBarbosa/meu-pedido/blob/master/Diagramas/gest%C3%A3o%20de%20projeto.PNG)
+
 **GPR9.** Os dados relevantes do projeto são identificados e planejados quanto à forma de coleta, armazenamento e distribuição. Um mecanismo é estabelecido para acessá-los, incluindo, se pertinente, questões de privacidade e segurança;
 * Os dados referentes ao projeto são todos armazenados no Github e Google Drive:<br>**Github** (https://github.com/MatheusRBarbosa/meu-pedido)<br>**Google Drive** (https://drive.google.com/drive/folders/1yJ4gWjmzyGMtU5vDfJqpAzYNkt0vSrBP?usp=sharing)
 
