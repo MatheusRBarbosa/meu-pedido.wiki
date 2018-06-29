@@ -17,3 +17,5 @@ registrados e comunicados
 e acompanhadas até as suas efetivas conclusões. Quando necessário, o
 escalonamento das ações corretivas para níveis superiores é realizado,
 de forma a garantir sua solução
+
+![](https://github.com/MatheusRBarbosa/meu-pedido/blob/master/Diagramas/metricas.PNG)
