@@ -20,4 +20,4 @@ Resultados Esperados da Gerência de Requisitos:
 * Revisões dos requisitos são formalmente registradas e realizadas a cada duas semanas, caso necessário é feita as devidas correções
 
 **GRE 5.** Mudanças nos requisitos são gerenciadas ao longo do projeto.
-
+![](https://github.com/MatheusRBarbosa/meu-pedido/blob/master/Diagramas/HistoricoES.PNG)
