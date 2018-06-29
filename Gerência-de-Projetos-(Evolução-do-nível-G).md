@@ -4,7 +4,7 @@ Resultados Esperados da Gerência de Projetos:
 
 **GPR1.** O escopo do trabalho para o projeto é definido;
 
-* Minimundo
+* # ## ## ### ## Minimundo
 
 O sistema será vendido para empresas atuantes no ramo de cantinas escolares universitarias. Ele terá dois tipos de usuários, tendo dois painéis diferentes. Os usuários (Aluno e Funcionários) serão identificados no sistema por meio de login e senha na página inicial do site, podendo estes criar seus combos preferidos, selecionar os produtos que desejam efetuar a compra, após feita a seleção, a tela para pagamento onde irá poder escolher a forma de pagamento via cartão de crédito cadastrado pelo aluno ou outro com outro cartão que queira cadastrar. O aluno irá poder cadastrar mais de um cartão. Após efetuado o pagamento, o sistema notificará o aluno com um código de sua compra para a retirada do seu produto. O pedido só será finalizado pelo funcionário, para que o sistema saiba a quantidade exata que há disponível no estoque. No painel do aluno temos um menu para realizar pedidos, um menu com edição das informações do aluno, observação das listas de pedidos realizados e a edição/cadastro de cartões. No painel do funcionário temos um menu com a lista de pedidos realizados, podendo ele finalizar os pedidos;
 um tela para realizar controle dos produtos, como edição de quantidade e preço, além de poder cadastrar um novo. E um link para poder gerar relatórios. O sistema será inicialmente um aplicação web mobile, podendo futuramente, ser um aplicativo mobile.
