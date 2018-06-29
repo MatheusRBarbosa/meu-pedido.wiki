@@ -16,7 +16,7 @@ Resultados Esperados da Gerência de Requisitos:
 
 * A rastreabilidade vertical é demonstrada através da dependência entre os requisitos, regras de negócio, diagrama de caso de uso e de classe  
 
-![](![](https://github.com/MatheusRBarbosa/meu-pedido/blob/master/Diagramas/regrasNegocioPedido.PNG))
+![](![](https://github.com/MatheusRBarbosa/meu-pedido/blob/master/Diagramas/regrasNegocioPedido.PNG)
 
 ![](https://github.com/MatheusRBarbosa/meu-pedido/blob/master/Diagramas/Caso_de_Uso.png)
 
