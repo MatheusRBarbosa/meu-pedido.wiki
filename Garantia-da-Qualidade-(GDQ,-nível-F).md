@@ -23,5 +23,5 @@ de forma a garantir sua solução
 
 ![](https://github.com/MatheusRBarbosa/meu-pedido/blob/master/Diagramas/taticas.PNG)
 
-
+* ### Métricas de qualidade 
 ![](https://github.com/MatheusRBarbosa/meu-pedido/blob/master/Diagramas/metricas.PNG)
