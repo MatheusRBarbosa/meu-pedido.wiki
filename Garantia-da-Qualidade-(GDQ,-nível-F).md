@@ -21,7 +21,7 @@ de forma a garantir sua solução
 <p align="justify">No nosso trabalho, utilizamos metodologia BDD (Behavior Driver Development) para escrever nossos testes, além de utilizamos software de análise de código chamado SonarCloud. Também apontamos algumas táticas para tratar atributos de qualidade, e definimos métricas de qualidade para o nosso projeto.</p>
 
 * ### Principais cenários de teste
-![](https://github.com/MatheusRBarbosa/meu-pedido/blob/master/Diagramas/teste_cadastro_cliente.JPG)
+![](https://github.com/MatheusRBarbosa/meu-pedido/blob/master/Diagramas/teste_cadastro_cliente.PNG)
 * ### Táticas e Atributos de Qualidade
 
 ![](https://github.com/MatheusRBarbosa/meu-pedido/blob/master/Diagramas/taticas.PNG)
