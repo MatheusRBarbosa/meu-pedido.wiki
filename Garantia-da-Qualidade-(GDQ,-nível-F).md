@@ -18,6 +18,9 @@ e acompanhadas até as suas efetivas conclusões. Quando necessário, o
 escalonamento das ações corretivas para níveis superiores é realizado,
 de forma a garantir sua solução
 
+<p align="justify">No nosso trabalho, utilizamos metodologia BDD (Behavior Driver Development) para escrever nossos testes, além de utilizamos software de análise de código chamado SonarCloud. Também apontamos algumas táticas para tratar atributos de qualidade, e definimos métricas de qualidade para o nosso projeto.</p>
+
+* ### Principais cenários de teste
 
 * ### Táticas e Atributos de Qualidade
 
